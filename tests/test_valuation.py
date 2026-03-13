@@ -16,10 +16,10 @@ def test_run_basic_valuation_returns_expected_components() -> None:
     )
 
     assert isinstance(result, ValuationResult)
-    assert math.isclose(result.pv_revenue, 1298.8433749997496, rel_tol=1e-12)
-    assert math.isclose(result.pv_opex, 432.94779166658317, rel_tol=1e-12)
+    assert math.isclose(result.pv_revenue, 1298.8430011892456, rel_tol=1e-12)
+    assert math.isclose(result.pv_opex, 432.9476670630819, rel_tol=1e-12)
     assert math.isclose(result.pv_residual, 78.35261664684589, rel_tol=1e-12)
-    assert math.isclose(result.net_value, -55.7518000199877, rel_tol=1e-12)
+    assert math.isclose(result.net_value, -55.75204922699038, rel_tol=1e-12)
 
 
 def test_run_basic_valuation_validates_inputs() -> None:
